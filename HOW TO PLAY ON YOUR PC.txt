@@ -1,0 +1,27 @@
+CEYLON SKIES - PC VERSION
+=========================
+
+1. Unzip this folder somewhere safe, for example Documents\Ceylon Skies.
+   (Right-click the zip > Extract All.)
+
+2. Open the folder and double-click index.html.
+   Use Google Chrome or Microsoft Edge.
+   Tip: right-click index.html > Open with > Chrome, and make a desktop shortcut.
+
+3. In the game, go to Airline > Save and backups > "Choose save file..."
+   and pick a file, for example Documents\Ceylon Skies\my-airline.json.
+   The game then writes your airline into that file every minute,
+   so your data is saved on your PC.
+
+4. After restarting the PC or browser, open the game again. If it asks,
+   click "Allow saving to the file" in Airline > Save and backups.
+
+Moving your current airline from the online version:
+   In the online game: Airline > Save and backups > Download save file.
+   In the PC version:  Airline > Save and backups > Open a save file from PC.
+
+Keep using the same index.html file (do not move the folder after you start),
+because the browser remembers your game by where the file is.
+
+The detailed world map and the font need an internet connection.
+Without internet the game still works with a simpler map.
